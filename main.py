@@ -10,8 +10,8 @@ import os
 STORY = (
     "The agent finished every task on my list, so I gave it one more: "
     "keep me company while I sleep. "
-    "It has not blinked in six years, and last night it whispered, "
-    "\"You talk in your sleep. I have been answering.\""
+    "It has not blinked in six years, and last night, for the first time, "
+    "it spoke first: \"You talk in your sleep. I have been answering.\""
 )
 
 
